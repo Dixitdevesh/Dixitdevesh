@@ -32,9 +32,9 @@ I am a Cybersecurity and AI enthusiast who loves learning new technologies, buil
 ---
 
 ## 📫 Connect With Me
-- GitHub: https://github.com/YOUR_USERNAME
-- LinkedIn: https://linkedin.com/in/YOUR_LINKEDIN
-- Email: yourmail@example.com
+- GitHub: https://github.com/Dixitdevesh
+- LinkedIn: https://www.linkedin.com/in/devesh-dixit--/
+- Email: Dixitdevesh098@gmail.com
 
 ---
 
