@@ -1,186 +1,239 @@
+````markdown
 <div align="center">
 
-# 👋 Hi, I'm Devesh Dixit
+# ⚡ ACCESS TERMINAL
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=1000&color=00FF9C&center=true&vCenter=true&width=700&lines=Cybersecurity+Enthusiast;AI+Explorer;Python+Developer;Linux+Learner;Open+Source+Contributor+in+Progress;Always+Learning+%F0%9F%9A%80" alt="Typing SVG" />
+```text
+██████╗ ███████╗██╗   ██╗███████╗███████╗██╗  ██╗
+██╔══██╗██╔════╝██║   ██║██╔════╝██╔════╝██║  ██║
+██║  ██║█████╗  ██║   ██║█████╗  ███████╗███████║
+██║  ██║██╔══╝  ╚██╗ ██╔╝██╔══╝  ╚════██║██╔══██║
+██████╔╝███████╗ ╚████╔╝ ███████╗███████║██║  ██║
+╚═════╝ ╚══════╝  ╚═══╝  ╚══════╝╚══════╝╚═╝  ╚═╝
+```
 
-### 🛡️ Cybersecurity Enthusiast • 🤖 AI Explorer • 🐍 Python Developer
+# 🛡️ Devesh Dixit
 
-<p>
-<a href="https://github.com/Dixitdevesh"><img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a>
-<a href="https://www.linkedin.com/in/devesh-dixit--/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white"></a>
-<a href="mailto:Dixitdevesh098@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white"></a>
-</p>
+### Cybersecurity • Artificial Intelligence • Python
 
-<img src="https://komarev.com/ghpvc/?username=Dixitdevesh&style=for-the-badge&color=00ff9c" />
+*"Learning never stops. Neither do I."*
 
 </div>
 
 ---
 
-# 💻 About Me
+# $ whoami
 
-```yaml
-Name: Devesh Dixit
-Location: India 🇮🇳
-
-Education:
-  B.Tech Computer Science Engineering
-
-Interests:
-  - Cybersecurity
-  - Artificial Intelligence
-  - Python
-  - Linux
-  - Networking
-  - Open Source
-
-Current Mission:
-  Learn → Build → Secure → Repeat
+```bash
+Name        : Devesh Dixit
+Location    : India 🇮🇳
+Education   : B.Tech Computer Science
+Focus       : Cybersecurity & AI
+Status      : Building. Learning. Improving.
 ```
 
 ---
 
-# 🚀 Currently Learning
+# $ mission
 
-- 🔐 Ethical Hacking
-- 🌐 Networking
-- 🐧 Linux
-- 🤖 AI & Automation
-- ☁️ Cloud Security
-- 💻 Open Source Development
+My goal is to become a cybersecurity professional by building practical projects,
+learning modern security concepts, contributing to open source, and continuously
+improving my technical skills.
 
 ---
 
-# 🛠 Tech Stack
+# $ current_objectives
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=python,html,css,javascript,git,github,linux,vscode,flask,mysql" />
-
-</div>
-
----
-
-# 📊 GitHub Stats
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=Dixitdevesh&show_icons=true&theme=tokyonight&hide_border=true"/>
-
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Dixitdevesh&layout=compact&theme=tokyonight&hide_border=true"/>
-
-</div>
+- Learn Ethical Hacking
+- Improve Linux Skills
+- Study Networking
+- Build AI Projects
+- Participate in Hackathons
+- Contribute to Open Source
 
 ---
 
-# 🔥 GitHub Streak
+# $ tech_stack
 
-<div align="center">
+## Languages
 
-<img src="https://streak-stats.demolab.com?user=Dixitdevesh&theme=tokyonight&hide_border=true"/>
+🐍 Python
 
-</div>
+🌐 HTML
 
----
+🎨 CSS
 
-# 📈 Contribution Graph
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Dixitdevesh&theme=github-dark&hide_border=true"/>
-
-</div>
+⚡ JavaScript
 
 ---
 
-# 🏆 GitHub Trophies
+## Tools
 
-<div align="center">
+Git
 
-<img src="https://github-profile-trophy.vercel.app/?username=Dixitdevesh&theme=matrix&no-frame=true&row=1&column=6"/>
+GitHub
 
-</div>
+VS Code
 
----
+Linux
 
-# 🚀 Featured Projects
-
-### 🛡️ MedGuard AI
-AI-powered medicine safety and awareness platform.
-
-### 🤖 AI Assistant
-Learning project focused on intelligent automation.
-
-### 🔒 Cybersecurity Tools
-Python scripts for automation and security practice.
-
-### 🌐 Web Development
-Building responsive web applications with HTML, CSS & JavaScript.
+Flask
 
 ---
 
-# 🎯 2026 Goals
+# $ projects
 
-- ✅ Strengthen Python Skills
-- 🔐 Learn Web Security
-- 🐧 Master Linux
-- 🌐 Master Networking Fundamentals
-- 🤝 Contribute to Open Source
-- 🏆 Participate in Hackathons
-- 📜 Earn Cybersecurity Certifications
-- 🚀 Build Real-World Security Projects
+## 🛡️ MedGuard AI
+
+AI-powered medicine verification system.
+
+Status
+
+```text
+██████████░░░░░░░░░░ 50%
+```
 
 ---
 
-# 📚 Currently Exploring
+## 🤖 AI Assistant
 
-- Ethical Hacking
-- AI Agents
-- Linux Internals
-- Malware Analysis
-- Secure Coding
-- Network Security
+Offline AI experiments and automation.
+
+Status
+
+```text
+███████░░░░░░░░░░░░░ 35%
+```
+
+---
+
+## 🔐 Cybersecurity Toolkit
+
+Python automation scripts and security utilities.
+
+Status
+
+```text
+█████░░░░░░░░░░░░░░░ 25%
+```
+
+---
+
+# $ learning_progress
+
+```text
+Python              █████████░░ 85%
+
+Linux               ███████░░░░ 70%
+
+Networking          ██████░░░░░ 60%
+
+Cybersecurity       █████░░░░░░ 55%
+
+Artificial Intelligence
+                    █████░░░░░░ 50%
+```
+
+---
+
+# $ roadmap
+
+```
+Learn Linux
+      │
+
+      ▼
+
+Networking
+
+      │
+
+      ▼
+
+Python Automation
+
+      │
+
+      ▼
+
+Ethical Hacking
+
+      │
+
+      ▼
+
+Cloud Security
+
+      │
+
+      ▼
+
+Security Research
+```
+
+---
+
+# $ github
+
+I enjoy building projects that help me learn by doing.
+
+Current interests include
+
+- Security Automation
+
+- AI Applications
+
+- Secure Web Development
+
+- Linux
+
 - Digital Forensics
 
+- Networking
+
 ---
 
-# 💡 Quote
+# $ currently_learning
+
+```text
+[████████████████░░░░] Linux
+
+[████████████░░░░░░░░] Networking
+
+[██████████░░░░░░░░░░] Ethical Hacking
+
+[█████████░░░░░░░░░░░] AI Automation
+```
+
+---
+
+# $ connect
+
+GitHub
+
+https://github.com/Dixitdevesh
+
+LinkedIn
+
+https://linkedin.com/in/devesh-dixit--
+
+Email
+
+Dixitdevesh098@gmail.com
+
+---
 
 <div align="center">
 
-> **"Security isn't about being unbreakable. It's about making attacks difficult enough that they fail."**
+```
+Connection Established
+
+Thank you for visiting.
+
+Keep Learning.
+Keep Building.
+Keep Securing.
+```
 
 </div>
-
----
-
-# 🤝 Let's Connect
-
-<p align="center">
-
-<a href="https://github.com/Dixitdevesh">
-<img src="https://img.shields.io/badge/GitHub-Follow-black?style=for-the-badge&logo=github">
-</a>
-
-<a href="https://www.linkedin.com/in/devesh-dixit--/">
-<img src="https://img.shields.io/badge/LinkedIn-Connect-blue?style=for-the-badge&logo=linkedin">
-</a>
-
-<a href="mailto:Dixitdevesh098@gmail.com">
-<img src="https://img.shields.io/badge/Email-Contact-red?style=for-the-badge&logo=gmail">
-</a>
-
-</p>
-
----
-
-<div align="center">
-
-## ⚡ Learn • Build • Secure • Repeat
-
-*"Every expert was once a beginner who never stopped learning."*
-
-⭐ If you like my work, consider following me!
-
-</div>
+````
