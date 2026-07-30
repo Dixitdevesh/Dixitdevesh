@@ -138,40 +138,7 @@ Artificial Intelligence
 
 # $ roadmap
 
-```
-Learn Linux
-      │
 
-      ▼
-
-Networking
-
-      │
-
-      ▼
-
-Python Automation
-
-      │
-
-      ▼
-
-Ethical Hacking
-
-      │
-
-      ▼
-
-Cloud Security
-
-      │
-
-      ▼
-
-Security Research
-```
-
----
 
 # $ github
 
