@@ -59,11 +59,9 @@ improving my technical skills.
 
 🐍 Python
 
-🌐 HTML
-
-🎨 CSS
-
-⚡ JavaScript
+  C
+  
+  Java
 
 ---
 
@@ -78,6 +76,10 @@ VS Code
 Linux
 
 Flask
+
+AntiGravity
+
+AutoCad
 
 ---
 
@@ -122,16 +124,16 @@ Status
 # $ learning_progress
 
 ```text
-Python              █████████░░ 85%
+Python              █████████░░ 45%
 
-Linux               ███████░░░░ 70%
+Linux               ███████░░░░ 30%
 
-Networking          ██████░░░░░ 60%
+Networking          ██████░░░░░ 6%
 
-Cybersecurity       █████░░░░░░ 55%
+Cybersecurity       █████░░░░░░ 5%
 
 Artificial Intelligence
-                    █████░░░░░░ 50%
+                    █████░░░░░░ 5%
 ```
 
 ---
